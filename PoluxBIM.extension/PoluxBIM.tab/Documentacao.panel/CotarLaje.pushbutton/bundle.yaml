@@ -1,0 +1,3 @@
+title: "Cotar Laje"
+tooltip: "Cota automaticamente em lote todas as arestas retas (ortogonais e inclinadas) e curvas (raios) do perímetro de uma ou mais lajes na vista de planta ativa, memorizando a última configuração."
+author: "PoluxBIM"

@@ -1,0 +1,10 @@
+{
+    "builtin": "False",
+    "default_enabled": "True",
+    "type": "extension",
+    "rocket_mode_compatible": "True",
+    "name": "PoluxBIM",
+    "description": "Ferramentas de automação e documentação BIM no Autodesk Revit",
+    "author": "PoluxBIM",
+    "dependencies": []
+}

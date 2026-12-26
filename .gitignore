@@ -1,0 +1,10 @@
+# Python / pyRevit caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
